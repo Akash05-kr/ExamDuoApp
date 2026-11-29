@@ -67,7 +67,7 @@ export default function HomeScreen() {
                 accessibilityIgnoresInvertColors
               />
               <View>
-                <Text style={styles.greeting}>Hi, Harsh</Text>
+                <Text style={styles.greeting}>Hi, Akash</Text>
                 <View style={styles.targetRow}>
                   <Text style={styles.targetText}>JEE Main • Target 2027</Text>
                   <ChevronDown size={14} color={COLORS.primaryDark} strokeWidth={2.3} />
