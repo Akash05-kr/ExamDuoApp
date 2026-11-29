@@ -3,11 +3,11 @@
 React Native (Expo) Android application built for the ExamDuo App Developer Intern recruitment assignment.
 
 ## Features
+1. **Home Screen UI:** Created the home screen, local assets, test series banner, category filters, course cards, selections summary, ranker cards, and floating bottom navigation.
 
-1. **Home Screen UI:** Recreates the Figma Home design with local bundled assets, custom fonts (`Nunito` and `Inter`), hero test series banner, category filters, course cards, selections summary, ranker cards, and floating bottom navigation bar (other tabs are placeholders).
-2. **In-App Practice WebView:** Every **Enroll** button opens `https://examduo.ai/cat/practice` inside the app via `react-native-webview` with loading progress, error/offline retry UI, a visible **Home** back button, and Android hardware back support.
-3. **Wi-Fi Connectivity Pop-up:** Monitors live Android Wi-Fi network state via `@react-native-community/netinfo` at the application root and displays `"Connected to Wi-Fi Network"` or `"Not Connected to Wi-Fi Network"` on real Wi-Fi connection transitions without startup false alerts or duplicate stacked pop-ups.
+2. **In-App Practice WebView:** Implemented WebView to open `https://examduo.ai/cat/practice` within the app when the user clicks on any Enroll button. Added a loading indicator, error handling, retry option, and back navigation.
 
+3. **Wi-Fi Connectivity Pop-up:** Used NetInfo to detect Wi-Fi connection and disconnection in real time. Displays "Connected to Wi-Fi Network" or "Not Connected to Wi-Fi Network" based on the connection status while handling duplicate events and unnecessary pop-ups.
 ## Tech Stack
 
 - React Native `0.88.1` & Expo SDK `58` (`expo-router`, `expo-font`, `expo-linear-gradient`, `expo-status-bar`)
