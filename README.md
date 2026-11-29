@@ -17,6 +17,11 @@ React Native (Expo) Android application built for the ExamDuo App Developer Inte
 - `react-native-safe-area-context`
 - `react-native-svg` & `lucide-react-native`
 
+## APK Download
+
+- **Release:** [v1.0.0](https://github.com/Akash05-kr/ExamDuoApp/releases/tag/v1.0.0)
+- **Direct APK (`ExamDuo.apk`):** https://github.com/Akash05-kr/ExamDuoApp/releases/download/v1.0.0/ExamDuo.apk
+
 ## Local Setup & Run
 
 ```bash
